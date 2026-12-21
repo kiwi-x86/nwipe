@@ -1,7 +1,7 @@
 # nwipe fork notes
 
 Upstream: https://github.com/martijnvanbrummelen/nwipe
-Current base: upstream **v0.43.1**
+Current base: upstream **v0.43.2**
 
 This file lists every change the fork carries on top of upstream so the changes can
 be re-applied when a new upstream release comes out. All fork code is marked in the
